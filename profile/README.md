@@ -82,9 +82,9 @@ Engineering, AI, design, and marketing. Different specialties, one shared builde
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/ACK-Techs/.github/main/assets/team/nisan-aksu-clean.jpeg" width="80" height="80" alt="Nisan Aksu" />
-      <p><strong><a href="https://www.linkedin.com/in/nisanaksu/">Nisan Aksu</a></strong><br/><sub>Co-Founder · Marketing &amp; Social Media</sub></p>
-      <p><a href="https://www.linkedin.com/in/nisanaksu/">LinkedIn</a></p>
+      <img src="https://raw.githubusercontent.com/ACK-Techs/.github/main/assets/team/yesim-arslan.webp" width="80" height="80" alt="Yeşim Arslan" />
+      <p><strong><a href="https://www.linkedin.com/in/yesim-arslan/">Yeşim Arslan</a></strong><br/><sub>Frontend Developer</sub></p>
+      <p><a href="https://www.linkedin.com/in/yesim-arslan/">LinkedIn</a></p>
     </td>
   </tr>
 </table>
@@ -128,11 +128,11 @@ Industrial Design graduate from METU. Translates user needs into clear product f
 
 Modern React/Next.js interfaces, 4th place at Haier Europe Datathon, and Learning-to-Rank search optimization.
 
-### Nisan Aksu
+### Yeşim Arslan
 
-**Co-Founder · Marketing & Social Media**
+**Frontend Developer**
 
-Statistics student at Gazi University and core team member at HUAWEI Student Developers Turkey. Leads ACK Techs' marketing and social media, sharing the story of our products across digital channels.
+Studied computer engineering at Muğla Sıtkı Koçman University and worked on an Arena simulation project that modeled airport baggage screening.
 
 </details>
 
