@@ -82,7 +82,7 @@ Engineering, AI, design, and marketing. Different specialties, one shared builde
   </tr>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/ACK-Techs/.github/main/assets/team/yesim-arslan.webp" width="80" height="80" alt="Yeşim Arslan" />
+      <img src="https://raw.githubusercontent.com/ACK-Techs/.github/main/assets/team/yesim-arslan-clean.webp" width="80" height="80" alt="Yeşim Arslan" />
       <p><strong><a href="https://www.linkedin.com/in/yesim-arslan/">Yeşim Arslan</a></strong><br/><sub>Frontend Developer</sub></p>
       <p><a href="https://www.linkedin.com/in/yesim-arslan/">LinkedIn</a></p>
     </td>
